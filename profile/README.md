@@ -1,6 +1,5 @@
-## Hi there 👋
 
-This is `paipai` _(TangJin Tech > [paipai Studio](https://github.com/paipai-Studio))_.
+This is `paipai` _([paipai Studio](https://github.com/paipai-Studio))_.
 
 * 🏷️ Project
 
@@ -11,5 +10,3 @@ _🔥🔥🔥 Anti Fraud && Telemarketing Scams_
 [PaddleHelix_dev2308](https://github.com/paipai-Studio/PaddleHelix_dev2308)
 ---
 _Bio-Computing Platform Featuring Large-Scale Representation Learning and Multi-Task Deep Learning_
-
-* 📮 Email: paipai@tangjt.cn
